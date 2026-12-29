@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10142f">
+  <meta name="description" content="BetCashIn Arcade — mini-jeux en mode démonstration.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>BetCashIn Arcade</title>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Accueil"><span class="brand-mark">BC</span><span>BET<span class="gold">CASH</span>IN</span></a>
+  <div class="top-actions"><span class="demo-pill">DÉMO</span><button id="soundToggle" class="icon-btn" aria-label="Activer ou couper le son">🔊</button><button id="installBtn" class="install-btn" hidden>Installer</button></div>
+</header>
+<main>
+  <section id="home" class="screen active">
+    <div class="hero">
+      <div class="hero-copy"><span class="eyebrow">ARCADE • DIVERTISSEMENT</span><h1>Le jeu commence <em>ici.</em></h1><p>Trois univers, une interface fluide. Joue en mode démo avec des crédits virtuels.</p><div class="wallet-card"><div><small>PORTEFEUILLE DÉMO</small><strong id="homeBalance">10 000</strong><small>CRÉDITS VIRTUELS</small></div><span class="coin-big">◉</span></div></div>
+      <div class="hero-orb">🎮</div>
+    </div>
+    <div class="section-head"><div><span class="eyebrow">À DÉCOUVRIR</span><h2>Choisis ton jeu</h2></div><span class="live-tag"><i></i> 3 JEUX DISPONIBLES</span></div>
+    <div class="game-grid">
+      <button class="game-card fruits" data-game="fruits"><span class="card-tag">SLOTS</span><div class="game-art">🍉 🍇 🍒</div><h3>Hot Coins & Fruits 243</h3><p>Fruits colorés, symboles bonus et tours palpitants.</p><span class="play-link">JOUER <b>→</b></span></button>
+      <button class="game-card olympus" data-game="olympus"><span class="card-tag">SLOTS • JACKPOT</span><div class="game-art">🏛️ ⚡ 🪙</div><h3>Sands of Olympus</h3><p>Entre dans le temple et découvre les multiplicateurs.</p><span class="play-link">JOUER <b>→</b></span></button>
+      <button class="game-card crash" data-game="crash"><span class="card-tag">CRASH</span><div class="game-art">✈️ 📈</div><h3>Crash Live</h3><p>Observe le multiplicateur et encaisse avant le crash.</p><span class="play-link">JOUER <b>→</b></span></button>
+    </div>
+    <div class="notice">ⓘ <span><b>Mode démonstration :</b> les crédits sont fictifs. Aucun dépôt, retrait ou gain en argent réel n’est possible.</span></div>
+  </section>
+
+  <section id="game" class="screen">
+    <div class="game-top"><button class="back-btn" id="backHome">← Accueil</button><span class="demo-pill">MODE DÉMO</span><button class="icon-btn" id="gameSound" aria-label="Son">🔊</button></div>
+    <div id="gameContent"></div>
+  </section>
+</main>
+<footer><span>BETCASHIN ARCADE</span><span>Divertissement • Crédits virtuels uniquement</span></footer>
+<script src="app.js"></script>
+</body>
+</html>
